@@ -51,7 +51,7 @@ AutoDock Vina, AutoDockTools (MGLTools), Open Babel, PyMOL, LigPlot+
 
 **Best pose interactions (LigPlot+):** H-bond with Arg27 (A), 3.17 Å; non-bonded contacts with Ser30, Asp118, Tyr100, Leu101, Ser102, Tyr119.
 
-![PyMOL](C:\Users\DELL\OneDrive\图片\Screenshots\Screenshot2026-12-25213546.png)
+![PyMOL](C:\Users\DELL\OneDrive\图片\Screenshots\Screenshot_2026-12-25_213546.png)
 ![LigPlot+](C:\Users\DELL\OneDrive\图片\Screenshots\Ligplot+_Result.png)
 
 ## Interpretation
